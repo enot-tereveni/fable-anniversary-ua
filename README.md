@@ -1,8 +1,10 @@
 # Українізатор Fable Anniversary
 
+![Fable Anniversary](https://necro-raccoon.github.io/img/fable-anniversary-wide.jpg)
+
 Класична казкова рольова гра в оновленому вигляді. Хлопець із маленького села стає героєм, а добрим чи лихим — вирішуєте ви.
 
-## [Завантажити 1.0](https://github.com/Necro-raccoon/necro-raccoon.github.io/releases/download/fable-anniversary-1.0/UA_fable_anniversary_1.0.zip) (7,1 МБ)
+## [Завантажити 1.0](https://github.com/enot-tereveni/fable-anniversary-ua/releases/latest/download/UA_fable_anniversary.zip) (7,1 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/fable-anniversary.html).
 
