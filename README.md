@@ -4,7 +4,7 @@
 
 Класична казкова рольова гра в оновленому вигляді. Хлопець із маленького села стає героєм, а добрим чи лихим — вирішуєте ви.
 
-## [Завантажити 1.1](https://github.com/enot-tereveni/fable-anniversary-ua/releases/latest/download/UA_fable_anniversary.zip) (7,1 МБ)
+## [Завантажити 1.2](https://github.com/enot-tereveni/fable-anniversary-ua/releases/latest/download/UA_fable_anniversary.zip) (7,1 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/fable-anniversary.html).
 
@@ -20,7 +20,7 @@
 2. Запустіть `Install_UA.bat`. Гру в стандартній теці Steam він знайде сам, інакше попросить показати, де вона лежить.
 3. Українська стоїть на місці англійської, озвучення лишається англійським.
 
-Linux і Steam Deck: у режимі робочого столу запустіть `Install_UA_Linux.sh` із того самого архіву.
+Linux і Steam Deck: у режимі робочого столу запустіть `Install_UA_Linux.sh` із того самого архіву. Цей встановлювач пробний: на Linux цієї гри ще ніхто не перевіряв. Якщо щось не так, напишіть нам.
 
 Прибрати переклад: `Uninstall_UA.bat`, на Linux — `Uninstall_UA_Linux.sh`.
 
